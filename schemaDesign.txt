@@ -1,0 +1,67 @@
+title Schema Design practice
+notation chen
+colorMode bold
+users [icon: user, color: blue]{
+  id integer autoincrement pk 
+  username string unique
+  email string unique
+  bio string
+
+  createdAt DateTime
+}
+
+subscriptions [icon: credit-card, color: red] {
+  id integer autoincrement pk
+  subscriptionType enum 
+  endDate DateTime
+  createdAt DateTime
+  userId integer fk
+}
+
+likes [icon: heart, color: pink] {
+  id integer pk
+  createdAt DateTime
+  userId integer fk
+  tweetsId integer fk
+}
+
+tweets [icon: message-circle, color:yellow] {
+  id integer pk
+  content string
+  createdAt DateTime
+  userId integer fk
+}
+
+follows [icon: users, color: purple] {
+  id integer pk
+  createdAt DateTime
+  followerId integer fk
+  followsId integer fk
+}
+
+comments [icon: message-square, color: orange] {
+  id integer pk
+  content string 
+  createdAt DateTime
+  userId integer fk
+  tweetsId integer fk
+  
+}
+
+media [icon: image, color: green] {
+  id integer pk
+  fileUrl string
+  type enum
+  createdAt DateTime
+  tweetsId integer fk
+}
+
+users.id < tweets.userId
+tweets.id < media.tweetsId
+users.id < comments.userId
+tweets.id < comments.tweetsId
+users.id - subscriptions.userId
+users.id < likes.userId
+tweets.id < likes.tweetsId
+follows.followerId > users.id
+follows.followsId > users.id
