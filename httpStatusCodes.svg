@@ -1,0 +1,345 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 820" width="1120" height="820">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .row-alt { fill: #f1f5f9; }
+      .card-bg { fill: #f1f5f9; }
+      .badge-bg { fill: #059669; }
+      .badge-text { fill: #ffffff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+      .kicker { fill: #059669; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 11.5px; font-weight: 700; letter-spacing: 0.4px; }
+      .title { fill: #1e293b; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 44px; font-weight: 800; letter-spacing: -0.8px; }
+      .subtitle { fill: #475569; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 15px; font-weight: 400; }
+      .brand-name { fill: #1e293b; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 20px; font-weight: 800; letter-spacing: -0.3px; }
+      .sec-title { fill: #0f172a; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 700; }
+      .mono { fill: #1e293b; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; font-size: 12px; font-weight: 500; }
+      .mono-bold { fill: #0f172a; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; font-size: 12px; font-weight: 700; }
+      .desc { fill: #475569; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 12.5px; font-weight: 400; }
+      .note { fill: #475569; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 11.5px; font-weight: 400; }
+      .note-bold { fill: #1e293b; font-weight: 700; }
+      .footer { fill: #64748b; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 11.5px; font-weight: 500; }
+      .divider { stroke: #cbd5e1; stroke-width: 1; }
+    </style>
+  </defs>
+
+  
+  <rect width="1120" height="820" class="bg" />
+
+  
+  <rect x="44" y="28" width="44" height="5" rx="1" fill="#10b981" />
+
+  
+  <text x="44" y="54" class="kicker">QUICK REFERENCE / HTTP STATUS CODES</text>
+  <text x="44" y="108" class="title">HTTP Status Codes</text>
+  <text x="530" y="104" class="subtitle">What each code means and when to send it.</text>
+
+  
+  <g transform="translate(932, 36)">
+    <rect x="0" y="0" width="32" height="32" rx="7" fill="#0f172a" />
+    <path d="M 9 11 L 14 16 L 9 21" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="16" y1="22" x2="23" y2="22" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" />
+    <text x="41" y="23" class="brand-name">DevSheets</text>
+  </g>
+  <text x="1076" y="104" class="kicker" text-anchor="end">01 / CLASSES, CODES &amp; REST PATTERNS</text>
+
+  
+  <line x1="44" y1="138" x2="1076" y2="138" class="divider" />
+
+  
+  <g transform="translate(44, 155)">
+    
+    <rect x="0" y="0" width="32" height="24" rx="5" class="badge-bg" />
+    <text x="16" y="12" class="badge-text">01</text>
+    <text x="43" y="17" class="sec-title">Classes and 1xx</text>
+
+    <g transform="translate(0, 36)">
+      <rect x="0" y="0" width="330" height="23" class="row-alt" />
+      <text x="10" y="15" class="mono">1xx <tspan class="mono-bold">Informational</tspan></text>
+      <text x="145" y="15" class="desc">Interim; a final response follows</text>
+
+      <text x="10" y="38" class="mono">2xx <tspan class="mono-bold">Successful</tspan></text>
+      <text x="145" y="38" class="desc">Received, understood, accepted</text>
+
+      <rect x="0" y="46" width="330" height="23" class="row-alt" />
+      <text x="10" y="61" class="mono">3xx <tspan class="mono-bold">Redirection</tspan></text>
+      <text x="145" y="61" class="desc">More action needed to finish</text>
+
+      <text x="10" y="84" class="mono">4xx <tspan class="mono-bold">Client Error</tspan></text>
+      <text x="145" y="84" class="desc">The request is at fault</text>
+
+      <rect x="0" y="92" width="330" height="23" class="row-alt" />
+      <text x="10" y="107" class="mono">5xx <tspan class="mono-bold">Server Error</tspan></text>
+      <text x="145" y="107" class="desc">Server failed a valid request</text>
+    </g>
+
+    <text x="10" y="167" class="note"><tspan class="note-bold">100</tspan> Continue: send the body. <tspan class="note-bold">101</tspan> Switching Protocols:</text>
+    <text x="10" y="182" class="note">Upgrade accepted (WebSocket). <tspan class="note-bold">103</tspan> Early Hints: Link headers</text>
+    <text x="10" y="197" class="note">to preload. <tspan class="note-bold">102</tspan> Processing is deprecated WebDAV.</text>
+
+    
+    <g transform="translate(0, 224)">
+      <rect x="0" y="0" width="32" height="24" rx="5" class="badge-bg" />
+      <text x="16" y="12" class="badge-text">02</text>
+      <text x="43" y="17" class="sec-title">2xx Success</text>
+
+      <g transform="translate(0, 36)">
+        <rect x="0" y="0" width="330" height="23" class="row-alt" />
+        <text x="10" y="15" class="mono">200 <tspan class="mono-bold">OK</tspan></text>
+        <text x="145" y="15" class="desc">Worked; body depends on method</text>
+
+        <text x="10" y="38" class="mono">201 <tspan class="mono-bold">Created</tspan></text>
+        <text x="145" y="38" class="desc">Resource made; URL in Location</text>
+
+        <rect x="0" y="46" width="330" height="23" class="row-alt" />
+        <text x="10" y="61" class="mono">202 <tspan class="mono-bold">Accepted</tspan></text>
+        <text x="145" y="61" class="desc">Queued, not done; may still fail</text>
+
+        <text x="10" y="84" class="mono">204 <tspan class="mono-bold">No Content</tspan></text>
+        <text x="145" y="84" class="desc">Worked; no body allowed</text>
+
+        <rect x="0" y="92" width="330" height="23" class="row-alt" />
+        <text x="10" y="107" class="mono">206 <tspan class="mono-bold">Partial Content</tspan></text>
+        <text x="145" y="107" class="desc">A range, with Content-Range</text>
+      </g>
+
+      <text x="10" y="167" class="note"><tspan class="note-bold">204</tspan> means nothing to send back, not deleted. <tspan class="note-bold">206</tspan> serves</text>
+      <text x="10" y="182" class="note">video seeking and resumed downloads.</text>
+    </g>
+
+    
+    <g transform="translate(0, 434)">
+      <rect x="0" y="0" width="32" height="24" rx="5" class="badge-bg" />
+      <text x="16" y="12" class="badge-text">03</text>
+      <text x="43" y="17" class="sec-title">3xx Redirects</text>
+
+      <rect x="0" y="36" width="330" height="106" rx="8" class="card-bg" />
+      <g transform="translate(10, 52)">
+        <text x="0" y="0" class="mono">Code</text>
+        <text x="172" y="0" class="mono">Lasts</text>
+        <text x="252" y="0" class="mono">Method</text>
+
+        <text x="0" y="16" class="mono">301 <tspan class="mono-bold">Moved Permanently</tspan></text>
+        <text x="172" y="16" class="mono">permanent</text>
+        <text x="252" y="16" class="mono">may GET</text>
+
+        <text x="0" y="32" class="mono">302 <tspan class="mono-bold">Found</tspan></text>
+        <text x="172" y="32" class="mono">temporary</text>
+        <text x="252" y="32" class="mono">may GET</text>
+
+        <text x="0" y="48" class="mono">303 <tspan class="mono-bold">See Other</tspan></text>
+        <text x="172" y="48" class="mono">temporary</text>
+        <text x="252" y="48" class="mono">GET</text>
+
+        <text x="0" y="64" class="mono">307 <tspan class="mono-bold">Temporary Redirect</tspan></text>
+        <text x="172" y="64" class="mono">temporary</text>
+        <text x="252" y="64" class="mono">same</text>
+
+        <text x="0" y="80" class="mono">308 <tspan class="mono-bold">Permanent Redirect</tspan></text>
+        <text x="172" y="80" class="mono">permanent</text>
+        <text x="252" y="80" class="mono">same</text>
+      </g>
+
+      <text x="10" y="158" class="note">All send Location. <tspan class="note-bold">301</tspan> and <tspan class="note-bold">302</tspan> may turn a POST into a GET,</text>
+      <text x="10" y="173" class="note"><tspan class="note-bold">303</tspan> always fetches with GET, <tspan class="note-bold">307</tspan> and <tspan class="note-bold">308</tspan> repeat the method</text>
+      <text x="10" y="188" class="note">and body. Only the permanent two are cacheable by default.</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(395, 155)">
+    
+    <rect x="0" y="0" width="32" height="24" rx="5" class="badge-bg" />
+    <text x="16" y="12" class="badge-text">04</text>
+    <text x="43" y="17" class="sec-title">4xx: everyday errors</text>
+
+    <g transform="translate(0, 36)">
+      <rect x="0" y="0" width="330" height="23" class="row-alt" />
+      <text x="10" y="15" class="mono">400 <tspan class="mono-bold">Bad Request</tspan></text>
+      <text x="145" y="15" class="desc">Malformed syntax or JSON</text>
+
+      <text x="10" y="38" class="mono">401 <tspan class="mono-bold">Unauthorized</tspan></text>
+      <text x="145" y="38" class="desc">Not authenticated: log in first</text>
+
+      <rect x="0" y="46" width="330" height="23" class="row-alt" />
+      <text x="10" y="61" class="mono">403 <tspan class="mono-bold">Forbidden</tspan></text>
+      <text x="145" y="61" class="desc">Understood, but refused</text>
+
+      <text x="10" y="84" class="mono">404 <tspan class="mono-bold">Not Found</tspan></text>
+      <text x="145" y="84" class="desc">No such resource (or hidden)</text>
+
+      <rect x="0" y="92" width="330" height="23" class="row-alt" />
+      <text x="10" y="107" class="mono">409 <tspan class="mono-bold">Conflict</tspan></text>
+      <text x="145" y="107" class="desc">Clashes with current state: a</text>
+      <text x="145" y="120" class="desc">duplicate or a stale edit</text>
+
+      <text x="10" y="143" class="mono">410 <tspan class="mono-bold">Gone</tspan></text>
+      <text x="145" y="143" class="desc">Removed, likely for good</text>
+    </g>
+
+    
+    <g transform="translate(0, 206)">
+      <rect x="0" y="0" width="32" height="24" rx="5" class="badge-bg" />
+      <text x="16" y="12" class="badge-text">05</text>
+      <text x="43" y="17" class="sec-title">4xx: more client errors</text>
+
+      <rect x="0" y="36" width="330" height="138" rx="8" class="card-bg" />
+      <g transform="translate(10, 52)">
+        <text x="0" y="0" class="mono">405 <tspan class="mono-bold">Method Not Allowed</tspan></text>
+        <text x="200" y="0" class="mono">see Allow header</text>
+
+        <text x="0" y="16" class="mono">406 <tspan class="mono-bold">Not Acceptable</tspan></text>
+        <text x="200" y="16" class="mono">no Accept match</text>
+
+        <text x="0" y="32" class="mono">408 <tspan class="mono-bold">Request Timeout</tspan></text>
+        <text x="200" y="32" class="mono">request too slow</text>
+
+        <text x="0" y="48" class="mono">413 <tspan class="mono-bold">Content Too Large</tspan></text>
+        <text x="200" y="48" class="mono">body too big</text>
+
+        <text x="0" y="64" class="mono">415 <tspan class="mono-bold">Unsupported Media Type</tspan></text>
+        <text x="200" y="64" class="mono">bad Content-Type</text>
+
+        <text x="0" y="80" class="mono">416 <tspan class="mono-bold">Range Not Satisfiable</tspan></text>
+        <text x="200" y="80" class="mono">Range past end</text>
+
+        <text x="0" y="96" class="mono">422 <tspan class="mono-bold">Unprocessable Content</tspan></text>
+        <text x="200" y="96" class="mono">fails validation</text>
+
+        <text x="0" y="112" class="mono">429 <tspan class="mono-bold">Too Many Requests</tspan></text>
+        <text x="200" y="112" class="mono">rate limited</text>
+      </g>
+
+      <text x="10" y="190" class="note"><tspan class="note-bold">405</tspan> must send Allow. <tspan class="note-bold">429</tspan>, and a temporary <tspan class="note-bold">413</tspan>, can send</text>
+      <text x="10" y="205" class="note">Retry-After. <tspan class="note-bold">422</tspan> is core HTTP now (RFC 9110), not WebDAV</text>
+      <text x="10" y="220" class="note">only. <tspan class="note-bold">418</tspan> is reserved: I'm a teapot is a joke RFC.</text>
+    </g>
+
+    
+    <g transform="translate(0, 444)">
+      <rect x="0" y="0" width="32" height="24" rx="5" class="badge-bg" />
+      <text x="16" y="12" class="badge-text">06</text>
+      <text x="43" y="17" class="sec-title">5xx Server errors</text>
+
+      <rect x="0" y="36" width="330" height="90" rx="8" class="card-bg" />
+      <g transform="translate(10, 52)">
+        <text x="0" y="0" class="mono">500 <tspan class="mono-bold">Internal Server Error</tspan></text>
+        <text x="195" y="0" class="mono">unhandled failure</text>
+
+        <text x="0" y="16" class="mono">501 <tspan class="mono-bold">Not Implemented</tspan></text>
+        <text x="195" y="16" class="mono">method unknown</text>
+
+        <text x="0" y="32" class="mono">502 <tspan class="mono-bold">Bad Gateway</tspan></text>
+        <text x="195" y="32" class="mono">upstream error</text>
+
+        <text x="0" y="48" class="mono">503 <tspan class="mono-bold">Service Unavailable</tspan></text>
+        <text x="195" y="48" class="mono">temporarily down</text>
+
+        <text x="0" y="64" class="mono">504 <tspan class="mono-bold">Gateway Timeout</tspan></text>
+        <text x="195" y="64" class="mono">upstream timeout</text>
+      </g>
+
+      <text x="10" y="142" class="note"><tspan class="note-bold">502</tspan> and <tspan class="note-bold">504</tspan> come from a gateway or proxy: the upstream</text>
+      <text x="10" y="157" class="note">reply was invalid (<tspan class="note-bold">502</tspan>) or too slow (<tspan class="note-bold">504</tspan>). <tspan class="note-bold">503</tspan> can send</text>
+      <text x="10" y="172" class="note">Retry-After. Not registered: nginx 499, Cloudflare 520 to 526.</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(746, 155)">
+    
+    <rect x="0" y="0" width="32" height="24" rx="5" class="badge-bg" />
+    <text x="16" y="12" class="badge-text">07</text>
+    <text x="43" y="17" class="sec-title">REST API patterns</text>
+
+    <g transform="translate(0, 36)">
+      <rect x="0" y="0" width="330" height="23" class="row-alt" />
+      <text x="10" y="15" class="mono-bold">GET</text>
+      <text x="135" y="15" class="desc"><tspan class="note-bold">200</tspan> with the resource</text>
+
+      <text x="10" y="38" class="mono-bold">POST create</text>
+      <text x="135" y="38" class="desc"><tspan class="note-bold">201</tspan> and a Location header</text>
+
+      <rect x="0" y="46" width="330" height="23" class="row-alt" />
+      <text x="10" y="61" class="mono-bold">PUT, PATCH</text>
+      <text x="135" y="61" class="desc"><tspan class="note-bold">200</tspan> with a body, or <tspan class="note-bold">204</tspan></text>
+
+      <text x="10" y="84" class="mono-bold">DELETE</text>
+      <text x="135" y="84" class="desc"><tspan class="note-bold">204</tspan>, <tspan class="note-bold">200</tspan> with a body, or <tspan class="note-bold">202</tspan></text>
+
+      <rect x="0" y="92" width="330" height="23" class="row-alt" />
+      <text x="10" y="107" class="mono-bold">Slow job</text>
+      <text x="135" y="107" class="desc"><tspan class="note-bold">202</tspan> and a status URL to poll</text>
+    </g>
+
+    <text x="10" y="167" class="note">A PUT that creates sends <tspan class="note-bold">201</tspan>. Use the most specific code and</text>
+    <text x="10" y="182" class="note">put the error details in the body.</text>
+
+    
+    <g transform="translate(0, 206)">
+      <rect x="0" y="0" width="32" height="24" rx="5" class="badge-bg" />
+      <text x="16" y="12" class="badge-text">08</text>
+      <text x="43" y="17" class="sec-title">Headers that go with codes</text>
+
+      <g transform="translate(0, 36)">
+        <rect x="0" y="0" width="330" height="23" class="row-alt" />
+        <text x="10" y="15" class="mono-bold">Location</text>
+        <text x="135" y="15" class="desc"><tspan class="note-bold">201</tspan>: new URL. <tspan class="note-bold">3xx</tspan>: where to go</text>
+
+        <text x="10" y="38" class="mono-bold">WWW-Authenticate</text>
+        <text x="135" y="38" class="desc"><tspan class="note-bold">401</tspan> must send: how to log in</text>
+
+        <rect x="0" y="46" width="330" height="23" class="row-alt" />
+        <text x="10" y="61" class="mono-bold">Allow</text>
+        <text x="135" y="61" class="desc"><tspan class="note-bold">405</tspan> must send: methods allowed</text>
+
+        <text x="10" y="84" class="mono-bold">Retry-After</text>
+        <text x="135" y="84" class="desc"><tspan class="note-bold">429</tspan>, <tspan class="note-bold">503</tspan>: seconds or a date</text>
+
+        <rect x="0" y="92" width="330" height="23" class="row-alt" />
+        <text x="10" y="107" class="mono-bold">Content-Range</text>
+        <text x="135" y="107" class="desc"><tspan class="note-bold">206</tspan>: bytes sent. <tspan class="note-bold">416</tspan>: full size</text>
+
+        <text x="10" y="130" class="mono-bold">ETag</text>
+        <text x="135" y="130" class="desc"><tspan class="note-bold">304</tspan> if If-None-Match matches</text>
+      </g>
+
+      <text x="10" y="185" class="note"><tspan class="note-bold">304</tspan> Not Modified has no body: the client reuses its cached</text>
+      <text x="10" y="200" class="note">copy. <tspan class="note-bold">1xx</tspan> and <tspan class="note-bold">204</tspan> responses have no body either.</text>
+    </g>
+
+    
+    <g transform="translate(0, 434)">
+      <rect x="0" y="0" width="32" height="24" rx="5" class="badge-bg" />
+      <text x="16" y="12" class="badge-text">09</text>
+      <text x="43" y="17" class="sec-title">Close calls</text>
+
+      <g transform="translate(0, 36)">
+        <rect x="0" y="0" width="330" height="36" class="row-alt" />
+        <text x="10" y="15" class="mono"><tspan class="mono-bold">401</tspan> or <tspan class="mono-bold">403</tspan></text>
+        <text x="135" y="15" class="desc"><tspan class="note-bold">401</tspan>: log in first. <tspan class="note-bold">403</tspan>: refused,</text>
+        <text x="135" y="30" class="desc">logged in or not</text>
+
+        <text x="10" y="53" class="mono"><tspan class="mono-bold">404</tspan> or <tspan class="mono-bold">410</tspan></text>
+        <text x="135" y="53" class="desc"><tspan class="note-bold">410</tspan> only when it is gone for good</text>
+
+        <rect x="0" y="61" width="330" height="36" class="row-alt" />
+        <text x="10" y="76" class="mono"><tspan class="mono-bold">400</tspan> or <tspan class="mono-bold">422</tspan></text>
+        <text x="135" y="76" class="desc"><tspan class="note-bold">422</tspan>: parses, fails validation. Many</text>
+        <text x="135" y="91" class="desc">APIs send <tspan class="note-bold">400</tspan> for both</text>
+
+        <text x="10" y="114" class="mono"><tspan class="mono-bold">302</tspan> or <tspan class="mono-bold">303</tspan></text>
+        <text x="135" y="114" class="desc">After a POST, redirect with <tspan class="note-bold">303</tspan></text>
+
+        <rect x="0" y="122" width="330" height="23" class="row-alt" />
+        <text x="10" y="137" class="mono"><tspan class="mono-bold">301</tspan> or <tspan class="mono-bold">308</tspan></text>
+        <text x="135" y="137" class="desc"><tspan class="note-bold">308</tspan> keeps a POST a POST</text>
+      </g>
+    </g>
+  </g>
+
+  
+  <line x1="44" y1="772" x2="1076" y2="772" class="divider" />
+  <text x="44" y="794" class="footer">Full sheet: <tspan class="note-bold">devsheets.io/sheets/http-status-codes</tspan></text>
+  <text x="560" y="794" class="footer" text-anchor="middle">HTTP Status Codes essentials | November 2026</text>
+  <text x="1015" y="794" class="footer" text-anchor="end">MDN HTTP Status</text>
+  <text x="1076" y="794" class="footer" text-anchor="end">1 / 1</text>
+</svg>
